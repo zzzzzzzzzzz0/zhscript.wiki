@@ -24,16 +24,16 @@
 	cm、下代码
 		git“commit -m ‘参数’”（带注释提交文件。再带 -a 谨慎）。
 	上代码、a、、
+	sa、下代码
+		（第一次 p 之前需要来下）
+		运行“ssh-add ~/.ssh/gmail-id_rsa”。
+		运行“ssh -T git@github.com”。
+	上代码、0、、
 	p、下代码
 		git“push origin master”。（上传）
 	上代码、0、、
 	p!、下代码
 		git“push origin HEAD --force”。（强行上传最近一个提交）
-	上代码、0、、
-	sa、下代码
-		（第一次 p 之前需要来下）
-		运行“ssh-add ~/.ssh/gmail-id_rsa”。
-		运行“ssh -T git@github.com”。
 	上代码、0、、
 	l、下代码
 		git log。（看 commit_id）
